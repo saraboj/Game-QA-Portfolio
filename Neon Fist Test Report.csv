@@ -1,0 +1,15 @@
+﻿Game : NEON FIST (Tesana AI),,,,,,,
+"Genre : 2D Fighting, Arcade",,,,,,,
+Browser : Brave (v 1.101.68),,,,,,,
+,,,,,,,
+,ID,System,Test,Expected,Result,Status,Bug ID
+,TC-01,Controls,Press each attack key once,Matching attack plays,The attack animation plays,Pass,
+,TC-02,Health,Land one hit,Opponent health bar drops,The opponent health bar reduces with every hit,Pass,
+,TC-03,KO,Empty a health bar,Loser lies on the floor,Loser floats mid air,Fail,BUG-001
+,TC-04,Audio,Start the game with earphones,Music plays smooth,Music is choppy,Fail,BUG-002
+,TC-05,Audio,Attack repeatedly on speakers ,Music plays smooth,Music is choppy with every hit,Fail,BUG-003
+,TC-06,Input ,Hold Left and Right together,Character behaves predictably,Player stops ; No jitter or sliding,Pass,
+,TC-07,Focus,Switch tab for 10 seconds and return, Fight and timer resume correctly ,The music keeps playing and the fight and timer resumes correctly,Pass,
+,TC-08,Display,Re-size the window mid-fight,Game and Health bar stays visible,Game and Health bar stays visible,Pass,
+,TC-09,Menu,Select Restart,The health and timer resets,The game restarts and resets the health and timer,Pass,
+,TC-10,Controls,Dodge,Player doesn’t take damage on dodge,Player takes damage even while dodging,Fail,BUG-004
